@@ -1,0 +1,39 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.cache/
+*.log
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+secrets/
+credentials.json
+
+# Private data and course materials
+data/
+*.zip
+*.tar.gz
+*.pdf
+*.pptx
+*.docx
+train_audio/
+test_audio/
+*.wav
+*.csv
+
+# Feature cache, weights and generated plots
+mel_cache_v2/
+*.npy
+*.npz
+*.pt
+*.pth
+/confusion_matrix.png
